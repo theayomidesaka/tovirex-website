@@ -6,7 +6,7 @@ export default function ServicesHero() {
       <div className="absolute bottom-[-20%] left-[-10%] w-[50vw] max-w-[600px] h-[600px] bg-gradient-to-tr from-[#00CCFF]/10 to-transparent rounded-full blur-[80px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-        <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-bold text-gray-900 mb-6 tracking-tight">
+        <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-semibold text-gray-900 mb-6 tracking-tight">
           Our Services
         </h1>
         <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">

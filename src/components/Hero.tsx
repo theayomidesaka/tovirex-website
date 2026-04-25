@@ -17,14 +17,14 @@ export default function Hero() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            href="#services"
+            href="/contact"
             className="group flex items-center gap-2 bg-black hover:bg-gray-800 text-white font-medium px-8 py-3.5 rounded-full transition-all"
           >
             Get In Touch
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
           <Link
-            href="#work"
+            href="/portfolio"
             className="flex items-center gap-2 bg-white hover:bg-gray-50 text-black font-medium px-8 py-3.5 rounded-full border border-gray-200 shadow-sm transition-all"
           >
             <PlayCircle className="w-5 h-5 text-gray-600" />

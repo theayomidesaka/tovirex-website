@@ -49,7 +49,7 @@ export default function Work() {
         </div>
 
         <Link
-          href="#all-work"
+          href="/portfolio"
           className="inline-flex items-center justify-center bg-black hover:bg-gray-800 text-white font-medium px-6 py-3 rounded-full transition-colors whitespace-nowrap"
         >
           View Portfolio &rarr;

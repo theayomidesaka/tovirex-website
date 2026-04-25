@@ -7,7 +7,7 @@ export default function AboutHero() {
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[80vw] max-w-[1000px] h-[600px] bg-white/40 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-bold text-center text-gray-900 mb-20 tracking-tight">
+        <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-semibold text-center text-gray-900 mb-20 tracking-tight">
           About Tovirex
         </h1>
 

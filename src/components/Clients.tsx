@@ -29,7 +29,7 @@ export default function Clients() {
       <div className="relative w-full overflow-hidden mt-8 flex group">
         <div className="flex animate-marquee shrink-0 gap-[0.225rem] pr-[0.225rem] items-center group-hover:[animation-play-state:paused]">
           {clientLogos.map((client, idx) => (
-            <div key={`first-${idx}`} className="flex items-center justify-center shrink-0 w-24 md:w-32 grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100">
+            <div key={`first-${idx}`} className="flex items-center justify-center shrink-0 w-24 md:w-32 transition-all duration-300">
               <div className="relative w-full h-16 md:h-20">
                 <Image src={client.logo} alt={client.name} fill className="object-contain" />
               </div>
@@ -38,7 +38,7 @@ export default function Clients() {
         </div>
         <div className="flex animate-marquee shrink-0 gap-[0.225rem] pr-[0.225rem] items-center group-hover:[animation-play-state:paused]" aria-hidden="true">
           {clientLogos.map((client, idx) => (
-            <div key={`second-${idx}`} className="flex items-center justify-center shrink-0 w-24 md:w-32 grayscale hover:grayscale-0 transition-all duration-300 opacity-60 hover:opacity-100">
+            <div key={`second-${idx}`} className="flex items-center justify-center shrink-0 w-24 md:w-32 transition-all duration-300">
               <div className="relative w-full h-16 md:h-20">
                 <Image src={client.logo} alt={client.name} fill className="object-contain" />
               </div>

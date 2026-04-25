@@ -24,14 +24,14 @@ export default function CTA() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
-            href="mailto:hello@tovirex.com"
+            href="/contact"
             className="flex items-center gap-2 bg-tovirex-cyan hover:bg-tovirex-cyan-dark text-black font-semibold px-8 py-3.5 rounded-full transition-colors w-full sm:w-auto justify-center"
           >
             Contact Us
             <ArrowRight className="w-4 h-4" />
           </Link>
           <Link
-            href="#services"
+            href="/portfolio"
             className="flex items-center gap-2 bg-white hover:bg-gray-100 text-black font-semibold px-8 py-3.5 rounded-full transition-colors w-full sm:w-auto justify-center"
           >
             View Our Work

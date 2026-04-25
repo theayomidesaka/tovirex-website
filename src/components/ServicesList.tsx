@@ -9,7 +9,7 @@ export default function ServicesList() {
       title: "Marketing Strategy",
       description: "We develop structured marketing strategies that help organizations position their brand clearly, reach the right audience, and achieve their business objectives.",
       icon: <Target className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/marketing.png"
+      image: "/images/marketing-services.png"
     },
     {
       id: "branding",
@@ -17,7 +17,7 @@ export default function ServicesList() {
       title: "Branding",
       description: "We help organizations build strong and consistent brand identities that reflect their values and strengthen recognition across all touchpoints.",
       icon: <Sparkles className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/branding.png"
+      image: "/images/branding-services.png"
     },
     {
       id: "digital",
@@ -25,7 +25,7 @@ export default function ServicesList() {
       title: "Digital Media & Content",
       description: "We create and manage digital content that engages audiences, strengthens visibility, and supports communication goals across digital platforms.",
       icon: <Laptop className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/digital_media.png"
+      image: "/images/digital-media.png"
     },
     {
       id: "pr",
@@ -33,7 +33,7 @@ export default function ServicesList() {
       title: "Public Relations & Communications",
       description: "We support organizations in managing perception, engaging stakeholders, and strengthening their public presence through effective communication.",
       icon: <Users className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/pr.png"
+      image: "/images/public-relation.png"
     },
     {
       id: "content",
@@ -41,7 +41,7 @@ export default function ServicesList() {
       title: "Content Creation",
       description: "We produce high-quality photography, video, and multimedia content designed to communicate ideas clearly and professionally.",
       icon: <Camera className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/work1.png"
+      image: "/images/content-creation.png"
     },
     {
       id: "integrated",
@@ -49,7 +49,7 @@ export default function ServicesList() {
       title: "Integrated Communications",
       description: "We bring strategy, content, and platforms together to deliver coordinated communication efforts that produce measurable impact.",
       icon: <Radio className="w-5 h-5 text-[#00CCFF]" />,
-      image: "/images/integrated.png"
+      image: "/images/integrated-comms.png"
     }
   ];
 
@@ -59,10 +59,10 @@ export default function ServicesList() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service) => (
             <div key={service.id} id={service.id} className="bg-white rounded-[2rem] p-8 shadow-sm hover:shadow-md transition-shadow flex flex-col h-full group">
-              
+
               <div className="flex justify-between items-start mb-8">
-                <div className="w-12 h-12 bg-[#EFF8FF] rounded-xl flex items-center justify-center transition-colors group-hover:bg-[#00CCFF] group-hover:text-white">
-                  <div className="text-[#00CCFF] group-hover:text-white transition-colors">
+                <div className="w-12 h-12 bg-[#EFF8FF] rounded-xl flex items-center justify-center">
+                  <div className="text-[#00CCFF]">
                     {service.icon}
                   </div>
                 </div>

@@ -4,14 +4,14 @@ import { Phone } from "lucide-react";
 import { submitInquiry } from "@/app/actions/submitInquiry";
 
 export default function ContactForm() {
-  const [selectedService, setSelectedService] = useState<string>("Branding");
+  const [selectedService, setSelectedService] = useState<string>("Marketing Strategy");
   const [state, formAction, isPending] = useActionState(submitInquiry, null as any);
 
   const services = [
     "Branding",
-    "Marketing/Advertisement",
-    "Photography/Videography",
-    "Social Media Management and Strategy"
+    "Marketing Strategy",
+    "Digital Media & Content",
+    "Public Relation"
   ];
 
   return (

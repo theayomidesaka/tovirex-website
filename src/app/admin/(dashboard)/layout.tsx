@@ -15,9 +15,8 @@ export default function AdminLayout({
           <div className="flex justify-between h-16">
             <div className="flex items-center gap-8">
               <div className="flex-shrink-0 flex items-center">
-                <Link href="/admin" className="flex items-center gap-3 text-white font-bold text-xl tracking-tighter">
+                <Link href="/admin" className="flex items-center gap-3">
                   <Image src="/icon.svg" alt="Tovirex Logo" width={120} height={32} className="brightness-0 invert" />
-                  Tovirex Admin
                 </Link>
               </div>
               <div className="hidden sm:flex sm:space-x-8">

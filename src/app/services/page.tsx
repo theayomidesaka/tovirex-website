@@ -8,6 +8,15 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: "Our Services | Tovirex",
   description: "Explore our integrated solutions designed to strengthen brands and improve communication effectiveness.",
+  openGraph: {
+    title: "Our Services | Tovirex",
+    description: "Explore our integrated solutions designed to strengthen brands and improve communication effectiveness.",
+    url: "/services",
+  },
+  twitter: {
+    title: "Our Services | Tovirex",
+    description: "Explore our integrated solutions designed to strengthen brands and improve communication effectiveness.",
+  },
 };
 
 export default function ServicesPage() {

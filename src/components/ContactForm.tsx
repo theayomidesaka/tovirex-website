@@ -1,9 +1,11 @@
 "use client";
-import { useState } from "react";
+import { useState, useActionState } from "react";
 import { Phone } from "lucide-react";
+import { submitInquiry } from "@/app/actions/submitInquiry";
 
 export default function ContactForm() {
   const [selectedService, setSelectedService] = useState<string>("Marketing Strategy");
+  const [state, formAction, isPending] = useActionState(submitInquiry, null as any);
 
   const services = [
     "Branding",
@@ -51,6 +53,7 @@ export default function ContactForm() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-4">
             {services.map((service) => (
               <button
+                type="button"
                 key={service}
                 onClick={() => setSelectedService(service)}
                 className={`py-5 px-6 rounded-2xl text-left font-semibold transition-all duration-300 ${selectedService === service
@@ -74,41 +77,55 @@ export default function ContactForm() {
             <h2 className="text-3xl font-bold text-gray-900 mb-2">Start Your Project</h2>
             <p className="text-gray-500 mb-10 text-sm">Tell us about your project.</p>
 
-            <form className="space-y-6">
+            {state?.message && (
+              <div className={`mb-6 p-4 rounded-xl text-sm ${state.success ? 'bg-green-50 text-green-700 border border-green-200' : 'bg-red-50 text-red-700 border border-red-200'}`}>
+                {state.message}
+              </div>
+            )}
+
+            <form action={formAction} className="space-y-6">
+              <input type="hidden" name="selectedService" value={selectedService} />
+              
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="flex flex-col gap-2">
                   <label htmlFor="firstName" className="text-sm font-medium text-gray-700">First Name</label>
-                  <input type="text" id="firstName" placeholder="Chuckwu" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  <input type="text" id="firstName" name="firstName" placeholder="Chuckwu" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  {state?.errors?.firstName && <span className="text-red-500 text-xs">{state.errors.firstName[0]}</span>}
                 </div>
                 <div className="flex flex-col gap-2">
                   <label htmlFor="lastName" className="text-sm font-medium text-gray-700">Last Name</label>
-                  <input type="text" id="lastName" placeholder="Bello" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  <input type="text" id="lastName" name="lastName" placeholder="Bello" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  {state?.errors?.lastName && <span className="text-red-500 text-xs">{state.errors.lastName[0]}</span>}
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="flex flex-col gap-2">
                   <label htmlFor="email" className="text-sm font-medium text-gray-700">Email Address</label>
-                  <input type="email" id="email" placeholder="cbello@testmail.com" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  <input type="email" id="email" name="email" placeholder="cbello@testmail.com" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  {state?.errors?.email && <span className="text-red-500 text-xs">{state.errors.email[0]}</span>}
                 </div>
                 <div className="flex flex-col gap-2">
                   <label htmlFor="phone" className="text-sm font-medium text-gray-700">Phone Number</label>
-                  <input type="tel" id="phone" placeholder="0810 350 0474" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  <input type="tel" id="phone" name="phone" placeholder="0810 350 0474" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                  {state?.errors?.phone && <span className="text-red-500 text-xs">{state.errors.phone[0]}</span>}
                 </div>
               </div>
 
               <div className="flex flex-col gap-2">
                 <label htmlFor="projectTitle" className="text-sm font-medium text-gray-700">Project Title</label>
-                <input type="text" id="projectTitle" placeholder="Project name" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                <input type="text" id="projectTitle" name="projectTitle" placeholder="Project name" className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm" />
+                {state?.errors?.projectTitle && <span className="text-red-500 text-xs">{state.errors.projectTitle[0]}</span>}
               </div>
 
               <div className="flex flex-col gap-2">
                 <label htmlFor="projectDescription" className="text-sm font-medium text-gray-700">Project Description</label>
-                <textarea id="projectDescription" rows={4} placeholder="Briefly describe what you're looking for..." className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm resize-none"></textarea>
+                <textarea id="projectDescription" name="projectDescription" rows={4} placeholder="Briefly describe what you're looking for..." className="w-full px-5 py-4 bg-[#F8FAFC] border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#00CCFF]/50 transition-all text-sm resize-none"></textarea>
+                {state?.errors?.projectDescription && <span className="text-red-500 text-xs">{state.errors.projectDescription[0]}</span>}
               </div>
 
-              <button type="submit" className="mt-8 bg-[#011116] hover:bg-black text-white font-semibold py-4 px-10 rounded-full transition-colors inline-block w-full sm:w-auto text-sm">
-                Submit
+              <button type="submit" disabled={isPending} className="mt-8 bg-[#011116] hover:bg-black text-white font-semibold py-4 px-10 rounded-full transition-colors inline-block w-full sm:w-auto text-sm disabled:opacity-70 disabled:cursor-not-allowed">
+                {isPending ? "Submitting..." : "Submit"}
               </button>
             </form>
           </div>

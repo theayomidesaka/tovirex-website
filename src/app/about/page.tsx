@@ -9,6 +9,15 @@ import Footer from "@/components/Footer";
 export const metadata = {
   title: "About Us | Tovirex",
   description: "Learn about Tovirex, our mission, vision, and core values.",
+  openGraph: {
+    title: "About Us | Tovirex",
+    description: "Learn about Tovirex, our mission, vision, and core values.",
+    url: "/about",
+  },
+  twitter: {
+    title: "About Us | Tovirex",
+    description: "Learn about Tovirex, our mission, vision, and core values.",
+  },
 };
 
 export default function AboutPage() {

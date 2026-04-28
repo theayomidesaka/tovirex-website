@@ -8,7 +8,7 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <Link href="/" className="font-bold text-2xl tracking-tighter text-black flex items-baseline">
-              <img src="/images/logo.svg" alt="ToVirex Logo" className="h-8 w-auto" />
+              <img src="/images/Logo.svg" alt="Tovirex Logo" className="h-8 w-auto" />
             </Link>
           </div>
 

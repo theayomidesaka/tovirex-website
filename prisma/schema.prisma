@@ -1,0 +1,22 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model ProjectInquiry {
+  id                 String   @id @default(cuid())
+  firstName          String
+  lastName           String
+  email              String
+  phone              String
+  projectTitle       String
+  projectDescription String   @db.Text
+  selectedService    String
+  createdAt          DateTime @default(now())
+
+  @@map("project_inquiries")
+}

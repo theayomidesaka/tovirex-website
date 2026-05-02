@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
   devIndicators: {
     position: 'bottom-right',
   },
+  allowedDevOrigins: [
+    'http://192.168.0.153:3000',
+    'http://192.168.0.153:3001',
+    '192.168.0.153'
+  ],
 };
 
 export default nextConfig;

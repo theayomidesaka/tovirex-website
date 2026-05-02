@@ -15,7 +15,7 @@ export default function ContactForm() {
   ];
 
   return (
-    <section className="pt-32 pb-24 bg-gradient-to-br from-[#F0F8FF] to-[#E5F2FE]">
+    <section className="pt-16 md:pt-32 pb-24 bg-gradient-to-br from-[#F0F8FF] to-[#E5F2FE]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row gap-16 items-start">
 
         {/* Left Side: Services Selection */}

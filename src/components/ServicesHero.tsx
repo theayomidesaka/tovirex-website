@@ -1,6 +1,6 @@
 export default function ServicesHero() {
   return (
-    <section className="relative pt-40 pb-24 bg-[#EFF8FF] overflow-hidden">
+    <section className="relative -mt-[110px] pt-[calc(6rem+110px)] pb-12 md:pb-24 bg-[#EFF8FF] overflow-hidden">
       {/* Decorative Wave/Gradient Background */}
       <div className="absolute top-[-20%] right-[-10%] w-[60vw] max-w-[800px] h-[800px] bg-gradient-to-bl from-[#00CCFF]/20 to-transparent rounded-full blur-[80px] pointer-events-none" />
       <div className="absolute bottom-[-20%] left-[-10%] w-[50vw] max-w-[600px] h-[600px] bg-gradient-to-tr from-[#00CCFF]/10 to-transparent rounded-full blur-[80px] pointer-events-none" />

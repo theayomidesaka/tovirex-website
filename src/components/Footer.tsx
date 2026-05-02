@@ -4,13 +4,13 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#011116] text-white pt-20 pb-16 border-t border-white/5">
+    <footer className="bg-[#011116] text-white pt-16 md:pt-20 pb-10 md:pb-16 border-t border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Top Section */}
-        <div className="flex flex-col md:flex-row justify-between mb-10 gap-10">
+        <div className="flex flex-col md:flex-row justify-between mb-8 md:mb-10 gap-8 md:gap-10">
           <div className="flex flex-col justify-between">
-            <Link href="/" className="inline-block mb-6">
+            <Link href="/" className="inline-block md:mb-6">
               <Image
                 src="/images/Logo-white.svg"
                 alt="Tovirex Logo"
@@ -19,7 +19,7 @@ export default function Footer() {
                 className="h-8 w-auto"
               />
             </Link>
-            <p className="text-gray-400 text-sm">
+            <p className="hidden md:block text-gray-400 text-sm">
               Copyright &copy;2026 Tovirex, LTD
             </p>
           </div>
@@ -35,10 +35,10 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="w-full h-[1px] bg-white/10 mb-10"></div>
+        <div className="w-full h-[1px] bg-white/10 mb-8 md:mb-10"></div>
 
         {/* Bottom Section */}
-        <div className="flex flex-col md:flex-row justify-between gap-10">
+        <div className="flex flex-col md:flex-row justify-between gap-8 md:gap-10">
           <div className="flex flex-col">
             <h4 className="font-semibold mb-4 text-sm text-white">Services</h4>
             <div className="flex flex-wrap gap-4 md:gap-6 text-gray-300 text-sm">
@@ -66,6 +66,13 @@ export default function Footer() {
               </a>
             </div>
           </div>
+        </div>
+
+        {/* Mobile Copyright */}
+        <div className="md:hidden mt-10 pt-6 border-t border-white/10 text-center">
+          <p className="text-gray-400 text-sm">
+            Copyright &copy;2026 Tovirex, LTD
+          </p>
         </div>
 
       </div>

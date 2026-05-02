@@ -266,11 +266,11 @@ export default function PortfolioGallery() {
               <span className="text-sm font-semibold text-gray-800">Digital Campaign</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-6 gap-6 auto-rows-[300px]">
-              <ProjectCard project={digitalProjects[0]} colSpan="md:col-span-4" sizes="(max-width: 768px) 100vw, 66vw" onClick={setActiveProject} />
               <div className="md:col-span-2 bg-[#011116] rounded-3xl p-8 flex items-center justify-center relative overflow-hidden group shadow-lg">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,204,255,0.1)_0%,transparent_60%)]" />
                 <h3 className="text-2xl font-bold text-white relative z-10 transition-transform duration-500 group-hover:scale-110">Digital Campaign</h3>
               </div>
+              <ProjectCard project={digitalProjects[0]} colSpan="md:col-span-4" sizes="(max-width: 768px) 100vw, 66vw" onClick={setActiveProject} />
               <ProjectCard project={digitalProjects[1]} onClick={setActiveProject} />
               <ProjectCard project={digitalProjects[2]} onClick={setActiveProject} />
             </div>
@@ -282,11 +282,11 @@ export default function PortfolioGallery() {
               <span className="text-sm font-semibold text-gray-800">Content Production</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-6 gap-6 auto-rows-[300px]">
-              <ProjectCard project={contentProjects[0]} colSpan="md:col-span-4" sizes="(max-width: 768px) 100vw, 66vw" onClick={setActiveProject} />
               <div className="md:col-span-2 bg-[#011116] rounded-3xl p-8 flex items-center justify-center relative overflow-hidden group shadow-lg">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,204,255,0.1)_0%,transparent_60%)]" />
                 <h3 className="text-2xl font-bold text-white relative z-10 transition-transform duration-500 group-hover:scale-110">Content Production</h3>
               </div>
+              <ProjectCard project={contentProjects[0]} colSpan="md:col-span-4" sizes="(max-width: 768px) 100vw, 66vw" onClick={setActiveProject} />
               <ProjectCard project={contentProjects[1]} onClick={setActiveProject} />
               <ProjectCard project={contentProjects[2]} onClick={setActiveProject} />
             </div>

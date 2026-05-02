@@ -53,7 +53,7 @@ export default function Approach() {
           How We Work
         </span>
 
-        <h2 className="max-w-4xl mx-auto text-3xl md:text-5xl font-semibold leading-[3.7rem] mb-6">
+        <h2 className="max-w-4xl mx-auto text-3xl md:text-5xl font-semibold leading-tight md:leading-[3.7rem] mb-6">
           Effective communication begins with understanding.
         </h2>
 
@@ -64,19 +64,19 @@ export default function Approach() {
 
         <div className="flex flex-col items-center gap-4">
           <div className="flex flex-col lg:flex-row lg:flex-nowrap items-center justify-center gap-4 w-full">
-            <div className="flex items-center text-[#ffffff] lg:mr-4 font-semibold text-2xl lg:text-[2.25rem] tracking-tight">
+            <div className="hidden lg:flex items-center text-[#ffffff] lg:mr-4 font-semibold text-2xl lg:text-[2.25rem] tracking-tight">
               How We Work
             </div>
 
             {steps.slice(0, 2).map((step) => (
               <div
                 key={step.id}
-                className={`flex items-center gap-3 bg-white/5 border ${step.borderColor} pl-4 py-4 pr-6 lg:pl-[0.625rem] lg:py-[0.625rem] lg:pr-[6.25rem] rounded-[1.25rem] shadow-lg ${step.glowColor} transition-transform hover:-translate-y-1 whitespace-nowrap w-full lg:w-auto`}
+                className={`flex items-center gap-3 bg-white/5 border ${step.borderColor} p-4 lg:pl-[0.625rem] lg:py-[0.625rem] lg:pr-[6.25rem] rounded-[1.25rem] shadow-lg ${step.glowColor} transition-transform hover:-translate-y-1 w-full lg:w-auto`}
               >
-                <div className={`${step.color} flex items-center justify-center w-14 h-14 lg:w-[5rem] lg:h-[5rem] rounded-[1rem] text-white shrink-0`}>
+                <div className={`${step.color} flex items-center justify-center w-12 h-12 lg:w-[5rem] lg:h-[5rem] rounded-[1rem] text-white shrink-0`}>
                   {step.icon}
                 </div>
-                <span className="font-medium text-2xl lg:text-[2.25rem]">{step.name}</span>
+                <span className="font-medium text-xl lg:text-[2.25rem] whitespace-nowrap">{step.name}</span>
               </div>
             ))}
           </div>
@@ -85,12 +85,12 @@ export default function Approach() {
             {steps.slice(2).map((step) => (
               <div
                 key={step.id}
-                className={`flex items-center gap-3 bg-white/5 border ${step.borderColor} pl-4 py-4 pr-6 lg:pl-[0.625rem] lg:py-[0.625rem] lg:pr-[6.25rem] rounded-[1.25rem] shadow-lg ${step.glowColor} transition-transform hover:-translate-y-1 whitespace-nowrap w-full lg:w-auto`}
+                className={`flex items-center gap-3 bg-white/5 border ${step.borderColor} p-4 lg:pl-[0.625rem] lg:py-[0.625rem] lg:pr-[6.25rem] rounded-[1.25rem] shadow-lg ${step.glowColor} transition-transform hover:-translate-y-1 w-full lg:w-auto`}
               >
-                <div className={`${step.color} flex items-center justify-center w-14 h-14 lg:w-[5rem] lg:h-[5rem] rounded-[1rem] text-white shrink-0`}>
+                <div className={`${step.color} flex items-center justify-center w-12 h-12 lg:w-[5rem] lg:h-[5rem] rounded-[1rem] text-white shrink-0`}>
                   {step.icon}
                 </div>
-                <span className="font-medium text-2xl lg:text-[2.25rem]">{step.name}</span>
+                <span className="font-medium text-xl lg:text-[2.25rem] whitespace-nowrap">{step.name}</span>
               </div>
             ))}
           </div>

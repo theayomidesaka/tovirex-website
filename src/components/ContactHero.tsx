@@ -6,8 +6,8 @@ export default function ContactHero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
         
         {/* Text Content */}
-        <div className="max-w-xl md:w-1/2 lg:max-w-none lg:w-auto pt-10 pb-20">
-          <h1 className="text-3xl md:text-[3rem] font-semibold text-gray-900 mb-6 tracking-tight leading-tight lg:whitespace-nowrap">
+        <div className="max-w-xl md:w-1/2 lg:max-w-none lg:w-auto pt-10 pb-0 md:pb-20">
+          <h1 className="text-4xl md:text-[3rem] font-semibold text-gray-900 mb-6 tracking-tight leading-tight lg:whitespace-nowrap">
             Let&apos;s Start a Conversation
           </h1>
           <p className="text-lg text-gray-600 leading-relaxed">
@@ -16,7 +16,7 @@ export default function ContactHero() {
         </div>
 
         {/* Featured Image */}
-        <div className="md:w-1/2 flex justify-center md:justify-end mt-10 md:mt-0 relative h-[400px] w-full">
+        <div className="md:w-1/2 flex justify-center md:justify-end mt-4 md:mt-0 relative h-[400px] w-full">
           {/* Subtle glow behind image */}
           <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#00CCFF]/20 blur-[80px] rounded-full pointer-events-none" />
           

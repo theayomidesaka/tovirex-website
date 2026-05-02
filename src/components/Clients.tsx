@@ -5,7 +5,6 @@ export default function Clients() {
     { name: "Starguide", logo: "/images/starguide.png" },
     { name: "Olive Tree Tour", logo: "/images/olivetreetour.png" },
     { name: "Interswitch", logo: "/images/interswitch.png" },
-    { name: "Orizin", logo: "/images/orizin.png" },
     { name: "Mimic", logo: "/images/mimic.png" },
     { name: "Astanolu", logo: "/images/astanolu.png" },
     { name: "Second Coming", logo: "/images/secondcoming.png" },
@@ -21,7 +20,7 @@ export default function Clients() {
           Clients
         </span>
 
-        <h3 className="text-[2.5rem] font-bold text-gray-900 mb-12 leading-tight">
+        <h3 className="text-3xl md:text-[2.5rem] font-bold text-gray-900 mb-12 leading-snug md:leading-tight">
           Trusted by Organisations Across Sectors
         </h3>
       </div>
